@@ -1,0 +1,6 @@
+name of the employee(1) is Mandeep
+ his salary = 344908.78
+
+name of the employee(2) is Singh
+ his salary = 48484.34
+

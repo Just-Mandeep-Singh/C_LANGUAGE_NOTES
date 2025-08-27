@@ -1,0 +1,1 @@
+this file is create by c program and it's number is 3.776000
